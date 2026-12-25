@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="uasift: a drop-in replacement for ua-parser-js 2.0">
+  <title>uasift: a drop-in replacement for ua-parser-js 2.0</title>
+  <rect width="1200" height="630" fill="#0c0a18"/>
+  <svg x="80" y="96" width="176" height="176" viewBox="0 0 64 64">
+  <rect x="6" y="8" width="52" height="7" rx="3.5" fill="#bef264"/>
+  <rect x="14" y="21" width="36" height="7" rx="3.5" fill="#bef264"/>
+  <rect x="22" y="34" width="20" height="7" rx="3.5" fill="#bef264"/>
+  <circle cx="32" cy="52" r="7" fill="#c4b5fd"/>
+  </svg>
+  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="296" y="215" font-size="108" font-weight="700" fill="#f1eefb">uasift</text>
+    <text x="80" y="362" font-size="44" font-weight="600" fill="#f1eefb">A drop-in replacement for ua-parser-js 2.0</text>
+    <text x="80" y="420" font-size="30" fill="#b9b2cf">User-agent parsing for JavaScript: same API, same results</text>
+    <text x="80" y="470" font-size="30" fill="#b9b2cf">A Rust core in WebAssembly behind the same functions and fields</text>
+    <text x="80" y="560" font-size="24" fill="#b9b2cf">MIT OR Apache-2.0 · github.com/Avarok-Cybersecurity/uasift</text>
+  </g>
+</svg>

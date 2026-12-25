@@ -1,0 +1,9 @@
+{
+  "name": "uasift",
+  "accent": { "light": "#6d28d9", "dark": "#c4b5fd" },
+  "brand": { "light": "#4d7c0f", "dark": "#bef264" },
+  "mark": {
+    "light": { "ink": "#4d7c0f", "dye": "#6d28d9" },
+    "dark": { "ink": "#bef264", "dye": "#c4b5fd" }
+  }
+}

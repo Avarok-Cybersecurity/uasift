@@ -1,0 +1,5 @@
+# Checked-in text is LF on every platform: generated files (js/index.d.ts, bench tables) are
+# compared byte for byte.
+* text=auto eol=lf
+*.gz binary
+*.png binary
