@@ -1,0 +1,103 @@
+{
+  "name": "@avarok/uasift",
+  "version": "0.1.0",
+  "description": "Drop-in for ua-parser-js 2.0.11: the same API, extensions, helpers and CLI, several times faster, with no dependencies. MIT OR Apache-2.0.",
+  "keywords": [
+    "ua-parser-js",
+    "user-agent",
+    "useragent",
+    "user-agent-parser",
+    "ua-parser",
+    "browser-detection",
+    "device-detection",
+    "bot-detection",
+    "client-hints",
+    "bot-detector"
+  ],
+  "homepage": "https://uasift.avarok.net",
+  "bugs": {
+    "url": "https://github.com/Avarok-Cybersecurity/uasift/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Avarok-Cybersecurity/uasift.git"
+  },
+  "author": "Thomas Braun",
+  "license": "MIT OR Apache-2.0",
+  "type": "commonjs",
+  "main": "js/index.js",
+  "types": "js/index.d.ts",
+  "bin": {
+    "ua-parser-js": "js/cli.js",
+    "uasift": "js/cli.js"
+  },
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./js/index.d.mts",
+        "default": "./js/index.mjs"
+      },
+      "require": {
+        "types": "./js/index.d.ts",
+        "default": "./js/index.js"
+      }
+    },
+    "./enums": {
+      "types": "./js/enums.d.ts",
+      "import": "./js/enums.mjs",
+      "require": "./js/enums.js"
+    },
+    "./extensions": {
+      "types": "./js/extensions.d.ts",
+      "import": "./js/extensions.mjs",
+      "require": "./js/extensions.js"
+    },
+    "./helpers": {
+      "types": "./js/helpers.d.ts",
+      "import": "./js/helpers.mjs",
+      "require": "./js/helpers.js"
+    },
+    "./bot-detection": {
+      "types": "./js/bot-detection.d.ts",
+      "import": "./js/bot-detection.mjs",
+      "require": "./js/bot-detection.js"
+    },
+    "./browser-detection": {
+      "types": "./js/browser-detection.d.ts",
+      "import": "./js/browser-detection.mjs",
+      "require": "./js/browser-detection.js"
+    },
+    "./device-detection": {
+      "types": "./js/device-detection.d.ts",
+      "import": "./js/device-detection.mjs",
+      "require": "./js/device-detection.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "js/*.js",
+    "js/*.mjs",
+    "js/*.d.ts",
+    "js/*.d.mts",
+    "js/enums.json",
+    "LICENSE-MIT",
+    "LICENSE-APACHE",
+    "NOTICE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "generate": "cargo run --release -p uasift-rules --bin gen && node scripts/gen-types.mjs",
+    "test": "node --test --test-concurrency=4 test/*.test.js",
+    "check:types": "node scripts/gen-types.mjs --check && tsc -p tsconfig.json",
+    "differential": "node compat/differential/run.mjs",
+    "upstream-suite": "bash compat/run-upstream-suite.sh",
+    "oracle:install": "npm ci --prefix compat/oracle"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "typescript": "5.9.3"
+  },
+  "sideEffects": false
+}
