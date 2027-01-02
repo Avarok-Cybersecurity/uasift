@@ -1,0 +1,19 @@
+name: Test the npm package
+description: What the release runs before it packs. The rehearsal in ci.yml runs the same file, so that it cannot pass on a set-up the release does not have.
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      with:
+        node-version: 24.22.2
+    - shell: bash
+      run: bash .github/scripts/registry-bootstrap.test.sh .github/scripts/registry-bootstrap.sh
+    - shell: bash
+      run: npm ci --ignore-scripts
+    - shell: bash
+      run: npm test
+    - shell: bash
+      run: npm run check:types
+    - shell: bash
+      run: bash scripts/pack-smoke.sh

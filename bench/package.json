@@ -1,0 +1,13 @@
+{
+  "name": "uasift-bench",
+  "private": true,
+  "description": "Pinned contenders and UA samples for bench/run.mjs. Never published.",
+  "license": "MIT OR Apache-2.0",
+  "dependencies": {
+    "bowser": "2.15.1",
+    "top-user-agents": "2.1.152",
+    "ua1": "npm:ua-parser-js@1.0.42",
+    "ua2": "npm:ua-parser-js@2.0.11",
+    "user-agents": "2.1.285"
+  }
+}
