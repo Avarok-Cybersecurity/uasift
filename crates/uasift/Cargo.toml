@@ -18,6 +18,6 @@ homepage.workspace = true
 
 [dev-dependencies]
 flate2 = "=1.1.5"
-serde_json = "=1.0.145"
+serde_json = "=1.0.157"
 proptest = "=1.9.0"
 uasift-rules = { path = "../uasift-rules" }
