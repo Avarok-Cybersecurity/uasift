@@ -3,3 +3,5 @@
 * text=auto eol=lf
 *.gz binary
 *.png binary
+js/rules.js linguist-generated
+crates/uasift/src/tables/*.rs linguist-generated

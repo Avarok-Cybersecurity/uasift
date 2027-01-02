@@ -1,0 +1,23 @@
+[package]
+name = "uasift"
+description = "User-agent parser: browser, engine, OS, device, CPU and bots, with the results of ua-parser-js 2.0.11. no_std, no unsafe, no dependencies, tables built at compile time. MIT OR Apache-2.0."
+keywords = ["user-agent", "ua-parser", "browser", "bot-detection", "no_std"]
+categories = ["web-programming", "parser-implementations", "no-std", "wasm"]
+documentation = "https://docs.rs/uasift"
+readme = "README.md"
+include = ["src/**/*.rs", "examples/**/*.rs", "README.md", "LICENSE-*", "NOTICE"]
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+
+[dependencies]
+
+[dev-dependencies]
+flate2 = "=1.1.5"
+serde_json = "=1.0.145"
+proptest = "=1.9.0"
+uasift-rules = { path = "../uasift-rules" }

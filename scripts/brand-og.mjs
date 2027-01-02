@@ -5,8 +5,8 @@ import { loadPalette, markBody } from './brand-mark.mjs';
 
 const CLAIM = 'A drop-in replacement for ua-parser-js 2.0';
 const WHAT = [
-  'User-agent parsing for JavaScript: same API, same results',
-  'A Rust core in WebAssembly behind the same functions and fields',
+  'Browser, system, device and crawlers from a user agent',
+  'The same interface, 9.5× faster, no dependencies',
 ];
 const FOOTER = 'MIT OR Apache-2.0 · github.com/Avarok-Cybersecurity/uasift';
 const BG = '#0c0a18';

@@ -1,0 +1,368 @@
+{
+  "Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) QtWebEngine/5.2.1 Chr0me/38.0.2125.122 Safari/537.36 LG Browser/8.00.00(LGE; 49LH604V-ZB; 03.20.40; 1; DTV_W16R); webOS.TV-2016; LG NetCast.TV-2013 Compatible (LGE, 49LH604V-ZB, wireless)": {
+    "os.version": [
+      "3",
+      "TV"
+    ]
+  },
+  "Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) QtWebEngine/5.2.1 Chrome/38.0.2125.122 Safari/537.36 HbbTV/1.2.1 (+DRM; LGE; 49UH668V-ZA; WEBOS3.0 03.00.87; W3_M16;)": {
+    "device.vendor": [
+      "LG",
+      "LGE"
+    ]
+  },
+  "Mozilla/5.0 (Linux; Android 4.4.4; MI 4LTE Build/KTU84P) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/33.0.0.0 Mobile Safari/537.36 AlipayDefined(nt:WIFI,ws:360|640|3.0) AliApp(AP/8.6.0.042102) AlipayClient/8.6.0.042102": {
+    "device.vendor": [
+      "Xiaomi",
+      null
+    ]
+  },
+  "Dalvik/2.1.0 (Linux## U## Android 7.0## MI PAD 3 MIUI/V8.2.8.0.0.NCICNEB)": {
+    "device.type": [
+      null,
+      "mobile"
+    ],
+    "device.model": [
+      null,
+      "MI PAD 3"
+    ],
+    "device.vendor": [
+      null,
+      "Xiaomi"
+    ]
+  },
+  "Dalvik/2.1.0 (Linux## U## Android 5.1## TCL Xess P17AA Build/LMY47D)": {
+    "device.type": [
+      "tablet",
+      null
+    ],
+    "device.model": [
+      "Xess P17AA",
+      null
+    ],
+    "device.vendor": [
+      "TCL",
+      null
+    ]
+  },
+  "Mozilla/5.0 (iPhone; CPU iPhone iPhone OS/10.3.2 like Mac OS X) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/13G36 Snapchat/10.13.2.0": {
+    "os.name": [
+      "iOS",
+      "macOS"
+    ],
+    "os.version": [
+      "10.3.2",
+      null
+    ]
+  },
+  "Mozilla/5.0 (iPhone; CPU iPhone iPhone OS/10.2.1 like Mac OS X) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/13G36 Snapchat/10.13.2.0": {
+    "os.name": [
+      "iOS",
+      "macOS"
+    ],
+    "os.version": [
+      "10.2.1",
+      null
+    ]
+  },
+  "Mozilla/5.0 (iPhone; CPU iPhone OS 11_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15G77 Version/11.4.1 Safari/604.1 AlohaBrowser/2.6.0b11": {
+    "browser.version": [
+      "2.6.0",
+      "2.6.0b11"
+    ]
+  },
+  "Mozilla/5.0 (iPhone; CPU iPhone OS 10_2 like Mac OS X) AppleWebKit/602.3.12 (KHTML, like Gecko) Mobile/14C92 Version/10.2 Safari/604.1 AlohaBrowser/2.5.1b2": {
+    "browser.version": [
+      "2.5.1",
+      "2.5.1b2"
+    ]
+  },
+  "Mozilla/5.0 (iPhone; CPU iPhone OS 11_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E302 Version/11.3.1 Safari/604.1 AlohaBrowser/2.5.1b2": {
+    "browser.version": [
+      "2.5.1",
+      "2.5.1b2"
+    ]
+  },
+  "Mozilla/5.0 (iPad; CPU OS 11_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15G77 Version/11.4.1 Safari/604.1 AlohaBrowser/2.5.1b2": {
+    "browser.version": [
+      "2.5.1",
+      "2.5.1b2"
+    ]
+  },
+  "Mozilla/5.0 (iPhone; CPU iPhone OS 11_2_1 like Mac OS X) AppleWebKit/604.4.7 (KHTML, like Gecko) Mobile/15C153 Version/11.2.1 Safari/604.1 AlohaBrowser/2.5.1b2": {
+    "browser.version": [
+      "2.5.1",
+      "2.5.1b2"
+    ]
+  },
+  "Mozilla/5.0 (iPad; CPU OS 9_3_5 like Mac OS X) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/13G36 Version/9.3.5 Safari/604.1 AlohaBrowser/2.6.0b11": {
+    "browser.version": [
+      "2.6.0",
+      "2.6.0b11"
+    ]
+  },
+  "Mozilla/5.0 (iPad; CPU OS 10_3_3 like Mac OS X) AppleWebKit/603.3.8 (KHTML, like Gecko) Mobile/14G60 Version/10.3.3 Safari/604.1 AlohaBrowser/2.5.1b2": {
+    "browser.version": [
+      "2.5.1",
+      "2.5.1b2"
+    ]
+  },
+  "Mozilla/5.0 (iPhone; CPU iPhone OS 9_3_5 like Mac OS X) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/13G36 Version/9.3.5 Safari/604.1 AlohaBrowser/2.5.2b8": {
+    "browser.version": [
+      "2.5.2",
+      "2.5.2b8"
+    ]
+  },
+  "Mozilla/5.0 (iPhone; CPU iPhone OS 12_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/16A5339e Version/12.0 Safari/604.1 AlohaBrowser/2.5.2b8": {
+    "browser.version": [
+      "2.5.2",
+      "2.5.2b8"
+    ]
+  },
+  "Mozilla/5.0 (iPhone; CPU iPhone OS 10_3_3 like Mac OS X) AppleWebKit/603.3.8 (KHTML, like Gecko) Mobile/14G60 Version/10.3.3 Safari/604.1 AlohaBrowser/2.6.0b11": {
+    "browser.version": [
+      "2.6.0",
+      "2.6.0b11"
+    ]
+  },
+  "Mozilla/5.0 (iPhone; CPU iPhone OS 10_3_2 like Mac OS X) AppleWebKit/603.2.4 (KHTML, like Gecko) AlohaBrowser/2.4.3b1 Mobile/14F89": {
+    "browser.version": [
+      "2.4.3",
+      "2.4.3b1"
+    ]
+  },
+  "Mozilla/5.0 (iPhone; CPU iPhone OS 11_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) AlohaBrowser/2.3.3b1 Mobile/15E302": {
+    "browser.version": [
+      "2.3.3",
+      "2.3.3b1"
+    ]
+  },
+  "Mozilla/5.0 (iPhone; CPU iPhone OS 11_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) OPT/65 Mobile/15G77": {
+    "browser.name": [
+      "WebKit",
+      "Opera Touch"
+    ],
+    "browser.version": [
+      "605.1.15",
+      "65"
+    ],
+    "browser.major": [
+      "605",
+      "65"
+    ]
+  },
+  "Mozilla/5.0 (iPhone; CPU iPhone OS 12_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) OPT/69 Mobile/16A366": {
+    "browser.name": [
+      "WebKit",
+      "Opera Touch"
+    ],
+    "browser.version": [
+      "605.1.15",
+      "69"
+    ],
+    "browser.major": [
+      "605",
+      "69"
+    ]
+  },
+  "Mozilla/5.0 (iPhone; CPU iPhone OS 11_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) OPT/1.10.36 Mobile/15G77": {
+    "browser.name": [
+      "WebKit",
+      "Opera Touch"
+    ],
+    "browser.version": [
+      "605.1.15",
+      "1.10.36"
+    ],
+    "browser.major": [
+      "605",
+      "1"
+    ]
+  },
+  "Mozilla/5.0 (iPhone; CPU iPhone OS 12_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Version/12.2 Safari/604.1 AlohaBrowser/2.8.3b4": {
+    "browser.version": [
+      "2.8.3",
+      "2.8.3b4"
+    ]
+  },
+  "Mozilla/5.0 (iPhone; CPU iPhone OS 12_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) OPT/1.11.0 Mobile/15E148": {
+    "browser.name": [
+      "WebKit",
+      "Opera Touch"
+    ],
+    "browser.version": [
+      "605.1.15",
+      "1.11.0"
+    ],
+    "browser.major": [
+      "605",
+      "1"
+    ]
+  },
+  "Mozilla/5.0 (iPhone; CPU iPhone OS 13_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) OPT/1.11.0 Mobile/15E148": {
+    "browser.name": [
+      "WebKit",
+      "Opera Touch"
+    ],
+    "browser.version": [
+      "605.1.15",
+      "1.11.0"
+    ],
+    "browser.major": [
+      "605",
+      "1"
+    ]
+  },
+  "Mozilla/5.0 (iPhone; CPU iPhone OS 12_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) OPT/1.11.0 Mobile/15E148": {
+    "browser.name": [
+      "WebKit",
+      "Opera Touch"
+    ],
+    "browser.version": [
+      "605.1.15",
+      "1.11.0"
+    ],
+    "browser.major": [
+      "605",
+      "1"
+    ]
+  },
+  "YahooMobile/1.0 (Yahoo! Search; 3.1.2) (Apple; iPod touch; iPhone OS/7.1.1); YHOO_Search_App/3.1.2": {
+    "os.name": [
+      "iOS",
+      null
+    ],
+    "os.version": [
+      "7.1.1",
+      null
+    ]
+  },
+  "YahooMobile/1.0 (Yahoo! Search; 3.1.3) (Apple; iPhone; iPhone OS/7.1.2); YHOO_Search_App/3.1.3": {
+    "os.name": [
+      "iOS",
+      null
+    ],
+    "os.version": [
+      "7.1.2",
+      null
+    ]
+  },
+  "Mozilla/5.0 (Linux; Android 4.4.4; MI 4LTE Build/KTU84P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/38.0.2125.122 YaBrowser/14.12.2125.9512.00 Mobile Safari/537.36": {
+    "device.vendor": [
+      "Xiaomi",
+      null
+    ]
+  },
+  "MQQBrowser/5.2/Mozilla/5.0 (Linux; Android 4.4.4; MI 4LTE Build/KTU84P) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/33.0.0.0 Mobile Safari/537.36": {
+    "device.vendor": [
+      "Xiaomi",
+      null
+    ]
+  },
+  "SoundCloud/3.0.0 build 2547; iPhone/iPhone OS/7.1.1": {
+    "os.name": [
+      "iOS",
+      null
+    ],
+    "os.version": [
+      "7.1.1",
+      null
+    ]
+  },
+  "Mozilla/5.0 (Linux; Android 7.1.2; Pacific Build/N2G48H) AppleWebKit/537.36 (KHTML, like Gecko) OculusBrowser/4.6.0.114370170 SamsungBrowser/4.0 Chrome/61.0.3163.141 Mobile VR Safari/537.36": {
+    "device.type": [
+      "xr",
+      "mobile"
+    ],
+    "device.model": [
+      "Pacific",
+      null
+    ]
+  },
+  "Mozilla/5.0 (iPhone; CPU iPhone OS 12_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) OPT/4 Mobile/15E148": {
+    "browser.name": [
+      "WebKit",
+      "Opera Touch"
+    ],
+    "browser.version": [
+      "605.1.15",
+      "4"
+    ],
+    "browser.major": [
+      "605",
+      "4"
+    ]
+  },
+  "Mozilla/5.0 (iPad; CPU OS 12_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) OPT/2 Mobile/16C50": {
+    "browser.name": [
+      "WebKit",
+      "Opera Touch"
+    ],
+    "browser.version": [
+      "605.1.15",
+      "2"
+    ],
+    "browser.major": [
+      "605",
+      "2"
+    ]
+  },
+  "Mozilla/5.0 (iPhone; CPU iPhone OS 11_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) OPT/74 Mobile/15G77": {
+    "browser.name": [
+      "WebKit",
+      "Opera Touch"
+    ],
+    "browser.version": [
+      "605.1.15",
+      "74"
+    ],
+    "browser.major": [
+      "605",
+      "74"
+    ]
+  },
+  "X-Puffin-Ua: iPhone OS/iPad4,1/1536x2048": {
+    "os.name": [
+      "iOS",
+      null
+    ],
+    "os.version": [
+      "iPad4",
+      null
+    ]
+  },
+  "Mozilla/5.0 (Linux; Android 11; Pixel 4a (5G)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/100.0.4896.79 Mobile Safari/537.36": {
+    "device.vendor": [
+      "Google",
+      null
+    ]
+  },
+  "Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) QtWebEngine/5.2.1 Chrome/38.0.2125.122 Safari/537.36 HbbTV/1.2.1 (+DRM; LGE; WEBOS3; WEBOS3.0 02.01.32; W3_M16;)": {
+    "device.vendor": [
+      "LG",
+      "LGE"
+    ]
+  },
+  "Mozilla/5.0 (Unknown; Linux armv7l) AppleWebKit/537.1+ HbbTV/1.2.1 (+DRM; LGE; WEBOS1; 05.05.35; 1M14;)": {
+    "device.vendor": [
+      "LG",
+      "LGE"
+    ]
+  },
+  "Mozilla/5.0 (Unknown; Linux armv7l) AppleWebKit/537.1+ HbbTV/1.2.1 (+DRM; LGE; WEBOS2.0; 04.00.90; HE_DTV_W15M;)": {
+    "device.vendor": [
+      "LG",
+      "LGE"
+    ]
+  },
+  "Mozilla/5.0 (FreeBSD; Viera; rv:34.0) Gecko/20100101 Firefox/34.0": {
+    "os.name": [
+      "Firefox OS",
+      "FreeBSD"
+    ],
+    "os.version": [
+      "34.0",
+      null
+    ]
+  }
+}

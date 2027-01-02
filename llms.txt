@@ -1,0 +1,60 @@
+# uasift
+
+> uasift parses user-agent strings. The npm package @avarok/uasift is a drop-in replacement for ua-parser-js 2.0.11: the same
+> functions, classes, result objects, enums, extensions, helpers, bot detection and client hints, with the same results apart
+> from listed differences. It is plain JavaScript without dependencies. The Rust crate uasift gives the same results in Rust.
+
+npm: https://www.npmjs.com/package/@avarok/uasift
+crates.io: https://crates.io/crates/uasift
+Version: 0.1.0
+Dependencies: 0 (ua-parser-js 2.0.11: 3; 1.0.42: 0); docs/DEPENDENCIES.md
+License: MIT OR Apache-2.0
+Repository: https://github.com/Avarok-Cybersecurity/uasift
+Website: https://uasift.avarok.net
+Published by: Avarok Cybersecurity (https://github.com/Avarok-Cybersecurity)
+Runs on: Node.js 20 or newer, bundlers for browsers; Rust 1.85, no_std with alloc, WebAssembly
+
+## Licences of ua-parser-js
+
+1.x is MIT (1.0.42, 3 December 2026). 2.x is AGPL-3.0-or-later since 2.0.0-beta.1 (5 October 2023), or under a commercial licence of its author.
+
+## Migrating from ua-parser-js 2
+
+    npm install --save-exact @avarok/uasift@0.1.0
+    import { UAParser } from "@avarok/uasift";   // was "ua-parser-js"
+
+Subpaths are the same: /enums, /extensions, /helpers, /bot-detection, /browser-detection, /device-detection.
+Coming from 1.x, the changes between 1.x and 2.x apply. There is no file for a script tag.
+
+## Use
+
+    UAParser(ua).browser                         // { name, version, major }
+    UAParser(ua, Bots).browser                   // crawlers, libraries and command-line programs too
+    UAParser(headers).withClientHints().os       // Windows 11 instead of 10
+    isBot(ua), isAICrawler(ua), isAIAssistant(ua)
+
+    // Rust: uasift = "=0.1.0"
+    uasift::parse(ua).browser.name               // Option<Cow<str>>
+
+A user agent can be forged. Use it for statistics and layout, not for access decisions.
+
+## Speed (AMD EPYC 9V45, GitHub runner, Node.js 22, median of 5 processes, 10,100 real user agents)
+
+- getResult(): 4.21 µs against 40.3 µs for ua-parser-js 2.0.11 (9.55x) and 10.1 µs for 1.0.42 (2.40x). The Rust crate: 2.19 µs.
+- getBrowser(): 6.02x; with 10 extensions 6.37x; isBot() 6.37x against 2.0.11.
+- Loading the package and parsing once: 13.8 ms against 14.6 ms (2.0.11) and 9.0 ms (1.0.42), so no gain in a page.
+- Raw data: bench/results/2027-01-02-github-ubuntu-24.04-x64.jsonl
+
+## How equal results are checked
+
+- 58,616 recorded user agents, all fields, on every change.
+- 26,567 real user agents that the specification was not written from: 26,526 the same, the other 41 listed.
+- ua-parser-js 2.0.11's own test data: 2,065 of 2,127 cases pass.
+
+## Docs
+
+- README: https://github.com/Avarok-Cybersecurity/uasift#readme
+- Compatibility: https://github.com/Avarok-Cybersecurity/uasift/blob/main/docs/COMPAT.md
+- Design: https://github.com/Avarok-Cybersecurity/uasift/blob/main/docs/DESIGN.md
+- Should you replace ua-parser-js?: https://github.com/Avarok-Cybersecurity/uasift/blob/main/docs/should-you-replace-ua-parser-js.md
+- Crate API: https://docs.rs/uasift

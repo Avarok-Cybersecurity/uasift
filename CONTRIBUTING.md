@@ -1,6 +1,6 @@
 # Contributing to uasift
 
-Thanks for helping. Bug reports with a minimal program, benchmark results from other machines,
+Thanks for helping. Bug reports with the user agent and what you expected, benchmark results from other machines,
 and fixes are all welcome.
 
 ## Ground rules
@@ -9,6 +9,8 @@ and fixes are all welcome.
   the source code of ua-parser-js 2.x (AGPL) or any other copyleft library when writing code here.
   Its public documentation and black-box behaviour are fine. If you have read its source
   recently, say so in the PR and limit yourself to tests and documentation.
+- **Rules have one home.** Change `crates/uasift-rules/src/rules/`, then run `npm run generate`. Files that
+  say `@generated` are never edited. Each rule names its source.
 - **No `unsafe`.** The crate has `#![forbid(unsafe_code)]`; CI checks it.
 - **Files stay at or under 250 lines.** Split along a real seam.
 - **Tests first.** A bug fix starts with a failing test. A new check is shown to fail once
@@ -20,11 +22,11 @@ and fixes are all welcome.
 
 ```sh
 cargo fmt --all -- --check
-cargo clippy --all-targets --all-features -- -D warnings
-cargo test --all-features
-npm ci && npm run build && npm test
+cargo clippy --workspace --all-targets -- -D warnings
+cargo test --workspace --release
+npm ci && npm test && npm run check:types
 bash scripts/guards.sh
-bash compat/run-upstream-suite.sh
+npm run oracle:install && npm run differential && npm run upstream-suite
 ```
 
 Benchmarks (`bench/`) are optional for most changes; if you claim a speed-up, include the

@@ -1,0 +1,70 @@
+# GeoHarness builds, audits, gates and deploys uasift.avarok.net with this file
+# (see .github/workflows/site.yml and https://github.com/Avarok-Cybersecurity/geoharness/blob/main/docs/config.md).
+# GeoHarness rejects unknown keys; the project-site generator's settings live in refresh.toml.
+
+[site]
+origin = "https://uasift.avarok.net"
+name = "uasift"
+language = "en"
+
+[identity]
+kind = "person"
+name = "Thomas Braun"
+url = "https://thomaspbraun.com"
+sameAs = ["https://github.com/tbraun96", "https://x.com/tbraun96"]
+organization = { name = "Avarok", url = "https://avarok.net" }
+
+[contentSignal]
+search = true
+aiInput = true
+aiTrain = true
+
+[[bots]]
+group = "search"
+tokens = ["Googlebot", "Bingbot", "OAI-SearchBot", "Claude-SearchBot", "PerplexityBot"]
+allow = ["/"]
+
+[[bots]]
+group = "user"
+tokens = ["ChatGPT-User", "Claude-User", "Perplexity-User"]
+allow = ["/"]
+
+[[bots]]
+group = "training"
+tokens = ["GPTBot", "ClaudeBot", "Google-Extended", "Applebot-Extended", "CCBot"]
+allow = ["/"]
+
+[[bots]]
+group = "other"
+tokens = ["*"]
+allow = ["/"]
+
+[content]
+mainSelector = "main"
+
+[content.sources]
+"/" = ["README.md"]
+"/docs/" = ["docs/*.md", "docs/design/*.md"]
+"/docs/design/" = ["docs/DESIGN.md"]
+"/docs/compat/" = ["docs/COMPAT.md"]
+"/docs/dependencies/" = ["docs/DEPENDENCIES.md"]
+"/docs/should-you-replace-ua-parser-js/" = ["docs/should-you-replace-ua-parser-js.md"]
+"/docs/design/01-interface/" = ["docs/design/01-interface.md"]
+"/docs/design/02-architecture/" = ["docs/design/02-architecture.md"]
+"/docs/design/03-speed/" = ["docs/design/03-speed.md"]
+"/docs/design/04-proof/" = ["docs/design/04-proof.md"]
+"/docs/design/05-bench/" = ["docs/design/05-bench.md"]
+
+[analytics]
+cloudflareWebAnalytics = true
+
+[llms]
+summary = "uasift parses user-agent strings and is a drop-in replacement for the npm package ua-parser-js 2.0.11: require('@avarok/uasift') instead of require('ua-parser-js'). The same UAParser function and class, result objects and methods, enums, extensions, helpers, bot detection and client hints, with the same results apart from listed differences. Plain JavaScript without dependencies, 9.5 times faster; also a Rust crate. MIT OR Apache-2.0, Node 20+."
+
+[[llms.sections]]
+title = "Project"
+routes = ["/"]
+
+[[llms.sections]]
+title = "Docs"
+routes = ["/docs/", "/docs/should-you-replace-ua-parser-js/", "/docs/dependencies/", "/docs/design/", "/docs/design/**", "/docs/compat/"]

@@ -13,8 +13,7 @@ body:
     id: repro
     attributes:
       label: Minimal program
-      description: The shortest `main` or test that shows it.
-      render: rust
+      description: The user agent or headers, and the shortest code that shows it.
     validations:
       required: true
   - type: input
@@ -24,13 +23,13 @@ body:
     validations:
       required: true
   - type: input
-    id: rustc
+    id: runtime
     attributes:
-      label: rustc --version
+      label: Node.js, browser or Rust version
     validations:
       required: true
   - type: textarea
     id: compat
     attributes:
       label: Behaviour in ua-parser-js 2.0 (if known)
-      description: If this is a compatibility difference, what the original crate does.
+      description: If this is a compatibility difference, what the original package returns.

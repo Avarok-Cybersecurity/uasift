@@ -1,0 +1,35 @@
+{
+  "name": "uasift",
+  "label": "github-ubuntu-24.04-x64",
+  "machineNote": "a shared GitHub-hosted runner",
+  "readme": "README.md",
+  "table": "bench/table.md",
+  "chartDir": "assets",
+  "palette": "assets/palette.json",
+  "themes": {
+    "light": {
+      "surface": "#fcfcfb",
+      "text": "#17151f",
+      "muted": "#55516a",
+      "grid": "#e4e2ea",
+      "others": [
+        "#4d7c0f",
+        "#475569",
+        "#94a3b8",
+        "#b45309"
+      ]
+    },
+    "dark": {
+      "surface": "#16131f",
+      "text": "#f1eefb",
+      "muted": "#b9b2cf",
+      "grid": "#2e2a3b",
+      "others": [
+        "#bef264",
+        "#94a3b8",
+        "#64748b",
+        "#f59e0b"
+      ]
+    }
+  }
+}
