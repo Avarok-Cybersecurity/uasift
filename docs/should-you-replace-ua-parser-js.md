@@ -20,7 +20,7 @@ uasift has the interface and results of 2.0.11 and is MIT or Apache-2.0:
 
 The pin is exact, so no later version reaches you before you choose it.
 
-There are two more reasons. It is 9.5 times faster on real traffic, which you notice if you go through logs and never if you parse one string per
+There are two more reasons. It is 9.6 times faster on real traffic, which you notice if you go through logs and never if you parse one string per
 visit. And it brings [no other package](DEPENDENCIES.md) along, where 2.0.11 brings three.
 
 ## The case against, as strong as I can make it

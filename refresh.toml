@@ -4,7 +4,6 @@
 
 manifest = "package.json"
 contact = "contact@avarok.net"
-installCommand = "npm install --save-exact @avarok/uasift@0.1.0"
 docsDirs = ["docs", "docs/design"]
 docsDescription = "The {name} documentation: compatibility with {replaces.name} {replaces.version}, design notes, how equal results are checked and the benchmark method."
 homeCards = ["How it works", "What this does not prove"]
@@ -14,14 +13,14 @@ programmingLanguage = ["JavaScript", "TypeScript", "Rust"]
 applicationSubCategory = "Node.js library"
 
 [hero]
-headline = "Know the browser, the device and the bot, 9.5 times faster."
-lede = "A drop-in replacement for {replaces.name} {replaces.version}: the same interface and results, with the few differences listed. No dependencies. For Node.js and bundlers, and as a Rust crate."
+headline = "Know the browser, the device and the bot from one string."
+lede = "A drop-in replacement for {replaces.name} 2.0.11: the same interface and results, with the few differences listed, and {stat3} the speed. No dependencies. For Node.js and bundlers, and as a Rust crate."
 actions = [
   { label = "Get started", href = "/#quick-start" },
   { label = "See the benchmarks", href = "/#benchmarks" },
 ]
 migration = [
-  "# package.json, and the same name in the import",
+  "# package.json, then the import",
   '- "ua-parser-js": "2.0.11"',
   '+ "@avarok/uasift": "0.1.0"',
 ]
@@ -35,6 +34,27 @@ value = "99.8%"
 label = "other packages"
 sub = "ua-parser-js 2.0.11 brings 3"
 value = "0"
+
+[[stats]]
+label = "faster than ua-parser-js 2.0.11"
+sub = "{ours} vs {theirs} µs · getResult(), one of 10,100 real user agents"
+from = { file = "bench/results/2027-01-02-github-ubuntu-24.04-x64.jsonl", key = "contender", where = { workload = "traffic" }, metric = "usPerUA", ours = "uasift", theirs = "ua2", better = "lower" }
+
+[bench]
+file = "bench/results/2027-01-02-github-ubuntu-24.04-x64.jsonl"
+key = "contender"
+where = { workload = "traffic" }
+metric = "usPerUA"
+title = "Parsing one real user agent"
+caption = "getResult() over 10,100 user agents of visits to websites, on an AMD EPYC 9V45. Median of 5 processes. Raw data is committed; the chart is generated from it. bowser has another API and gives other results."
+unit = "µs, lower is better"
+rows = [
+  { match = "uasift", label = "uasift 0.1.0", ours = true },
+  { match = "crate", label = "uasift, the Rust crate", ours = true },
+  { match = "bowser", label = "bowser 2.15.1", ours = false },
+  { match = "ua1", label = "ua-parser-js 1.0.42", ours = false },
+  { match = "ua2", label = "ua-parser-js 2.0.11", ours = false },
+]
 
 [[nav]]
 label = "Docs"
