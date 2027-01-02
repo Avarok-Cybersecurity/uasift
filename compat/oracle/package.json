@@ -1,0 +1,9 @@
+{
+  "name": "uasift-oracle",
+  "private": true,
+  "description": "Black-box reference for the differential and upstream-suite harnesses: ua-parser-js 2.0.11 (AGPL-3.0-or-later), installed here only, never a dependency of uasift and never read, only called.",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "ua-parser-js": "2.0.11"
+  }
+}

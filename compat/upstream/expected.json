@@ -1,0 +1,17 @@
+{
+  "browser": { "passed": 301, "cases": 304 },
+  "device": { "passed": 944, "cases": 984 },
+  "os": { "passed": 261, "cases": 272 },
+  "cpu": { "passed": 37, "cases": 39 },
+  "engine": { "passed": 24, "cases": 24 },
+  "extension/cli": { "passed": 9, "cases": 9 },
+  "extension/crawler": { "passed": 184, "cases": 186 },
+  "extension/email": { "passed": 63, "cases": 65 },
+  "extension/extra-devices": { "passed": 38, "cases": 38 },
+  "extension/fetcher": { "passed": 67, "cases": 67 },
+  "extension/inapp": { "passed": 20, "cases": 21 },
+  "extension/library": { "passed": 35, "cases": 35 },
+  "extension/mediaplayer": { "passed": 55, "cases": 55 },
+  "extension/vehicle": { "passed": 5, "cases": 6 },
+  "ua-ch": { "passed": 22, "cases": 22 }
+}

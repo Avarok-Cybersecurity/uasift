@@ -1,0 +1,16 @@
+[
+  {
+    "id": "browscap",
+    "repo": "browscap/browscap",
+    "commit": "f6f1ca85cb7833261529304cbd71c5b3b4538e7c",
+    "license": "MIT",
+    "directory": "tests/issues"
+  },
+  {
+    "id": "whichbrowser",
+    "repo": "WhichBrowser/Parser-PHP",
+    "commit": "d410d4d6cfeebc828e45277f126704a93e464617",
+    "license": "MIT",
+    "directory": "tests/data"
+  }
+]
