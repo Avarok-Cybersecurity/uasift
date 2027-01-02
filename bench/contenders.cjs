@@ -1,10 +1,11 @@
 'use strict';
-// The libraries the benchmark compares. Each contender is reduced to the same four operations
+// The libraries the benchmark compares. Each contender is reduced to the same operations
 // (one per kind of call a workload makes), or null where the library has no such call; a null
 // operation makes the cell not applicable, it is never emulated.
 //   result(ua)  -> the full parse, as the library returns it
 //   browser(ua) -> the browser component only
 //   allExt(ua)  -> the full parse with all ten built-in extensions
+//   cold(ua)    -> result(ua), timed from before the library was loaded
 //   isBot(ua)   -> bot detection from the UA string
 // ua-parser-js 2.0.11 is the reference: it is only required and called (black box).
 const fs = require('node:fs');
@@ -76,6 +77,7 @@ const CONTENDERS = {
     dropIn: false,
     native: path.join(root, 'target', 'release', 'examples', 'throughput'),
     notApplicable: {
+      cold: 'is not loaded by Node',
       browser: 'is timed on the full parse only',
       allExt: 'is timed on the full parse only',
       isBot: 'is timed on the full parse only',
@@ -140,7 +142,10 @@ function contender(name) {
 /** Loads a contender: { name, display, package, dropIn, version, ops }. Throws with a clear message. */
 function load(name) {
   const c = contender(name);
-  return { name, display: c.display, package: c.package, dropIn: c.dropIn, native: c.native, ...c.load() };
+  const { version, ops } = c.load();
+  // `cold` is a full parse too; cell.mjs times the loading with it.
+  const cold = c.native ? null : ops.result;
+  return { name, display: c.display, package: c.package, dropIn: c.dropIn, native: c.native, version, ops: { ...ops, cold } };
 }
 
 /** Why a contender cannot run an operation, or null when it can. Needs no loading. */

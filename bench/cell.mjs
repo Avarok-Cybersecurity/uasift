@@ -19,12 +19,18 @@ const [name, workloadName, limitArg] = args;
 const limit = limitArg === 'all' ? null : Number(limitArg);
 if (limit !== null && !(Number.isInteger(limit) && limit > 0)) throw new Error(`limit must be a positive integer or all, not ${limitArg}`);
 
+const { op, cold } = workload(workloadName);
+const uas = inputs(workloadName, limit);
+const beforeLoad = process.hrtime.bigint();
 const contender = load(name);
-const { op } = workload(workloadName);
 const call = contender.ops[op];
 if (call === null) throw new Error(`${name} has no ${op} operation; run.mjs records this cell as not applicable`);
-const uas = inputs(workloadName, limit);
-
+if (cold) {
+  const out = call(uas[0]);
+  const usPerUA = Number(process.hrtime.bigint() - beforeLoad) / 1e3;
+  print({ usPerUA, passes: 1, checksum: out === null ? 0 : 1 });
+  process.exit(0);
+}
 if (contender.native) {
   print(timeNative());
   process.exit(0);

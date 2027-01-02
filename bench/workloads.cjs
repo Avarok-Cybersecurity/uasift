@@ -4,6 +4,8 @@
 //   traffic   the intoli `user-agents` sample (10,000 visitor profiles, repeats kept, so common
 //             UAs weigh as they did in the traffic) followed by the 100 `top-user-agents`
 //   corpus    every distinct UA of the public golden corpus, docs/spec/golden/core.jsonl.gz
+//   first     require() and one parse of a modern desktop Chrome UA, timed together, in a process
+//             that has done nothing else
 //   latency   one modern desktop Chrome UA, LATENCY_REPEATS times
 //   browser, extensions, isbot: the traffic UAs, with getBrowser(), all ten built-in
 //             extensions, and isBot() respectively
@@ -46,6 +48,7 @@ function corpusUAs() {
 const WORKLOADS = {
   traffic: { op: 'result', title: 'getResult(), real traffic', uas: trafficUAs },
   corpus: { op: 'result', title: 'getResult(), full corpus', uas: corpusUAs },
+  first: { op: 'cold', title: 'load the package and parse once', uas: () => [CHROME], cold: true },
   latency: { op: 'result', title: 'getResult(), one Chrome UA', uas: () => Array(LATENCY_REPEATS).fill(CHROME) },
   browser: { op: 'browser', title: 'getBrowser(), real traffic', uas: trafficUAs },
   extensions: { op: 'allExt', title: '10 extensions, real traffic', uas: trafficUAs },

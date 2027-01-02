@@ -91,7 +91,7 @@ for (const name of new Set([REFERENCE, ...wanted])) {
 }
 const active = wanted.filter((name) => loaded[name] !== undefined);
 for (const name of active) {
-  for (const op of ['result', 'browser', 'allExt', 'isBot']) {
+  for (const op of ['result', 'cold', 'browser', 'allExt', 'isBot']) {
     if ((loaded[name].ops[op] === null) !== (notApplicable(name, op) !== null)) {
       throw new Error(`${name}: operation ${op} and its not-applicable reason disagree (bench/contenders.cjs)`);
     }
