@@ -1,0 +1,26 @@
+[package]
+name = "uasift-rules"
+description = "The rule tables of uasift, their generator, and a reference engine that tests compare the shipped ones with."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+readme = false
+publish = false
+
+[dependencies]
+# Unicode data tables are deliberately left out: every JS class (\w, \d, \s, \b, ".")
+# and the /i flag are translated to explicit ASCII classes in `jsre`, so no Unicode
+# case-folding or Perl-class tables are needed, and the semantics stay JavaScript's.
+regex = { version = "=1.13.2", default-features = false, features = ["std", "perf"] }
+aho-corasick = { version = "=1.1.5", default-features = false, features = ["std", "perf-literal"] }
+regex-syntax = { version = "=0.8.12", default-features = false, features = ["std"] }
+fancy-regex = { version = "=0.21.0", default-features = false, features = ["std", "perf"] }
+
+[dev-dependencies]
+flate2 = "=1.1.5"
+serde_json = "=1.0.145"
+proptest = "=1.9.0"

@@ -1,6 +1,7 @@
-REFRESH.md
-REFRESH-*.md
 node_modules/
 target/
 dist/
 .DS_Store
+site-dist/
+fuzz/corpus/
+fuzz/artifacts/

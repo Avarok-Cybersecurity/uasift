@@ -1,0 +1,14 @@
+# Runs the library inside WebAssembly (wasm32-unknown-unknown) without any import: check.mjs.
+[package]
+name = "uasift-wasm-check"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+uasift = { path = "../../crates/uasift" }
