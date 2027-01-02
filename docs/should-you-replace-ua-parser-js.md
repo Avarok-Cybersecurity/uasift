@@ -37,6 +37,9 @@ you nothing.
 **"A parser like this lives from its updates."** It does. New phones appear every week, and ua-parser-js will know them first. uasift
 has its tests and a list of what is missing, and no fourteen years of practice. If the newest devices matter to you, stay.
 
+**"One maintainer. What if he stops?"** Then anyone can continue it, because MIT and Apache-2.0 allow that. And since the interface is the
+original's, going back is a change of name.
+
 **"The same results, except when they are not."** True. Of 26,567 real user agents that nobody had looked at while writing uasift, 41 gave another result.
 They are [listed](../compat/corpus/differences.json), one by one. In the original's own test data, 62 of 2,127 cases differ, mostly rare phones.
 If your numbers have to be identical to last year's, run both on your own data first. It takes a minute.
