@@ -17,7 +17,7 @@ homepage.workspace = true
 [dependencies]
 
 [dev-dependencies]
-flate2 = "=1.1.5"
+flate2 = "=1.2.0"
 serde_json = "=1.0.145"
 proptest = "=1.9.0"
 uasift-rules = { path = "../uasift-rules" }
