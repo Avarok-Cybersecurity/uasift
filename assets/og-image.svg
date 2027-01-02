@@ -11,7 +11,7 @@
     <text x="296" y="215" font-size="108" font-weight="700" fill="#f1eefb">uasift</text>
     <text x="80" y="362" font-size="44" font-weight="600" fill="#f1eefb">A drop-in replacement for ua-parser-js 2.0</text>
     <text x="80" y="420" font-size="30" fill="#b9b2cf">Browser, system, device and crawlers from a user agent</text>
-    <text x="80" y="470" font-size="30" fill="#b9b2cf">The same interface, 9.5× faster, no dependencies</text>
+    <text x="80" y="470" font-size="30" fill="#b9b2cf">The same interface, 9.6× faster, no dependencies</text>
     <text x="80" y="560" font-size="24" fill="#b9b2cf">MIT OR Apache-2.0 · github.com/Avarok-Cybersecurity/uasift</text>
   </g>
 </svg>
