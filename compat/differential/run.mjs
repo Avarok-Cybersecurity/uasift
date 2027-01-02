@@ -83,7 +83,8 @@ function compareHeaders(origin, h) {
 
 allUAs.filter((ua) => !known.has(ua)).forEach((ua) => compareUA('recorded', ua));
 generated.forEach((ua) => compareUA('variant', ua));
-chHeaders.forEach((h) => compareHeaders('recorded', h));
+chHeaders.filter((h) => !Object.values(h).some((value) => known.has(value)))
+  .forEach((h) => compareHeaders('recorded', h));
 headers.forEach((h) => compareHeaders('variant', h));
 
 const sums = { recorded: { cases: 0, differ: 0 }, variant: { cases: 0, differ: 0 } };

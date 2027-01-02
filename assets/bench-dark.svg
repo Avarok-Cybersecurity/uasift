@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 758" width="900" height="758" role="img" aria-label="User agents parsed per second">
+<rect width="900" height="758" fill="#16131f"/>
+<g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="20" y="30" font-size="18" font-weight="600" fill="#f1eefb">User agents parsed per second</text>
+<text x="20" y="52" font-size="13" fill="#b9b2cf">Median of 5 processes, log scale, higher is better; n/a: no such call, or not timed on it</text>
+<line x1="210.0" y1="64" x2="210.0" y2="676" stroke="#2e2a3b"/>
+<text x="210.0" y="692" font-size="11" text-anchor="middle" fill="#b9b2cf">10.0k/s</text>
+<line x1="500.0" y1="64" x2="500.0" y2="676" stroke="#2e2a3b"/>
+<text x="500.0" y="692" font-size="11" text-anchor="middle" fill="#b9b2cf">100k/s</text>
+<line x1="790.0" y1="64" x2="790.0" y2="676" stroke="#2e2a3b"/>
+<text x="790.0" y="692" font-size="11" text-anchor="middle" fill="#b9b2cf">1.00M/s</text>
+<text x="200" y="116.5" font-size="13" text-anchor="end" fill="#f1eefb">getResult(), real traffic</text>
+<rect x="210" y="70" width="398.8" height="14" rx="2" fill="#c4b5fd"/>
+<text x="614.8" y="81" font-size="11" fill="#b9b2cf">237k/s</text>
+<rect x="210" y="87" width="481.3" height="14" rx="2" fill="#bef264"/>
+<text x="697.3" y="98" font-size="11" fill="#b9b2cf">457k/s</text>
+<rect x="210" y="104" width="114.6" height="14" rx="2" fill="#94a3b8"/>
+<text x="330.6" y="115" font-size="11" fill="#b9b2cf">24.8k/s</text>
+<rect x="210" y="121" width="288.7" height="14" rx="2" fill="#64748b"/>
+<text x="504.7" y="132" font-size="11" fill="#b9b2cf">99.0k/s</text>
+<rect x="210" y="138" width="325.5" height="14" rx="2" fill="#f59e0b"/>
+<text x="541.5" y="149" font-size="11" fill="#b9b2cf">133k/s</text>
+<text x="200" y="219.5" font-size="13" text-anchor="end" fill="#f1eefb">getResult(), full corpus</text>
+<rect x="210" y="173" width="390.8" height="14" rx="2" fill="#c4b5fd"/>
+<text x="606.8" y="184" font-size="11" fill="#b9b2cf">223k/s</text>
+<rect x="210" y="190" width="394.9" height="14" rx="2" fill="#bef264"/>
+<text x="610.9" y="201" font-size="11" fill="#b9b2cf">230k/s</text>
+<rect x="210" y="207" width="84.5" height="14" rx="2" fill="#94a3b8"/>
+<text x="300.5" y="218" font-size="11" fill="#b9b2cf">19.6k/s</text>
+<rect x="210" y="224" width="204.8" height="14" rx="2" fill="#64748b"/>
+<text x="420.8" y="235" font-size="11" fill="#b9b2cf">50.9k/s</text>
+<rect x="210" y="241" width="294.1" height="14" rx="2" fill="#f59e0b"/>
+<text x="510.1" y="252" font-size="11" fill="#b9b2cf">103k/s</text>
+<text x="200" y="322.5" font-size="13" text-anchor="end" fill="#f1eefb">getResult(), one Chrome UA</text>
+<rect x="210" y="276" width="430.7" height="14" rx="2" fill="#c4b5fd"/>
+<text x="646.7" y="287" font-size="11" fill="#b9b2cf">306k/s</text>
+<rect x="210" y="293" width="480.1" height="14" rx="2" fill="#bef264"/>
+<text x="696.1" y="304" font-size="11" fill="#b9b2cf">452k/s</text>
+<rect x="210" y="310" width="111.6" height="14" rx="2" fill="#94a3b8"/>
+<text x="327.6" y="321" font-size="11" fill="#b9b2cf">24.3k/s</text>
+<rect x="210" y="327" width="253.4" height="14" rx="2" fill="#64748b"/>
+<text x="469.4" y="338" font-size="11" fill="#b9b2cf">74.8k/s</text>
+<rect x="210" y="344" width="350.5" height="14" rx="2" fill="#f59e0b"/>
+<text x="566.5" y="355" font-size="11" fill="#b9b2cf">162k/s</text>
+<text x="200" y="425.5" font-size="13" text-anchor="end" fill="#f1eefb">getBrowser(), real traffic</text>
+<rect x="210" y="379" width="517.3" height="14" rx="2" fill="#c4b5fd"/>
+<text x="733.3" y="390" font-size="11" fill="#b9b2cf">608k/s</text>
+<text x="214" y="407" font-size="11" fill="#b9b2cf">n/a</text>
+<rect x="210" y="413" width="291.3" height="14" rx="2" fill="#94a3b8"/>
+<text x="507.3" y="424" font-size="11" fill="#b9b2cf">101k/s</text>
+<rect x="210" y="430" width="416.7" height="14" rx="2" fill="#64748b"/>
+<text x="632.7" y="441" font-size="11" fill="#b9b2cf">273k/s</text>
+<rect x="210" y="447" width="412.7" height="14" rx="2" fill="#f59e0b"/>
+<text x="628.7" y="458" font-size="11" fill="#b9b2cf">265k/s</text>
+<text x="200" y="528.5" font-size="13" text-anchor="end" fill="#f1eefb">10 extensions, real traffic</text>
+<rect x="210" y="482" width="301.6" height="14" rx="2" fill="#c4b5fd"/>
+<text x="517.6" y="493" font-size="11" fill="#b9b2cf">110k/s</text>
+<text x="214" y="510" font-size="11" fill="#b9b2cf">n/a</text>
+<rect x="210" y="516" width="68.3" height="14" rx="2" fill="#94a3b8"/>
+<text x="284.3" y="527" font-size="11" fill="#b9b2cf">17.2k/s</text>
+<text x="214" y="544" font-size="11" fill="#b9b2cf">n/a</text>
+<text x="214" y="561" font-size="11" fill="#b9b2cf">n/a</text>
+<text x="200" y="631.5" font-size="13" text-anchor="end" fill="#f1eefb">isBot(), real traffic</text>
+<rect x="210" y="585" width="473.3" height="14" rx="2" fill="#c4b5fd"/>
+<text x="689.3" y="596" font-size="11" fill="#b9b2cf">429k/s</text>
+<text x="214" y="613" font-size="11" fill="#b9b2cf">n/a</text>
+<rect x="210" y="619" width="240.1" height="14" rx="2" fill="#94a3b8"/>
+<text x="456.1" y="630" font-size="11" fill="#b9b2cf">67.3k/s</text>
+<text x="214" y="647" font-size="11" fill="#b9b2cf">n/a</text>
+<text x="214" y="664" font-size="11" fill="#b9b2cf">n/a</text>
+<rect x="210" y="703" width="10" height="10" rx="2" fill="#c4b5fd"/>
+<text x="224" y="712" font-size="11" fill="#f1eefb">uasift 0.1.0</text>
+<rect x="380" y="703" width="10" height="10" rx="2" fill="#bef264"/>
+<text x="394" y="712" font-size="11" fill="#f1eefb">uasift crate (Rust) 0.1.0</text>
+<rect x="550" y="703" width="10" height="10" rx="2" fill="#94a3b8"/>
+<text x="564" y="712" font-size="11" fill="#f1eefb">ua-parser-js 2.0.11</text>
+<rect x="720" y="703" width="10" height="10" rx="2" fill="#64748b"/>
+<text x="734" y="712" font-size="11" fill="#f1eefb">ua-parser-js 1.0.42</text>
+<rect x="210" y="721" width="10" height="10" rx="2" fill="#f59e0b"/>
+<text x="224" y="730" font-size="11" fill="#f1eefb">bowser 2.15.1 (other API)</text>
+</g></svg>
